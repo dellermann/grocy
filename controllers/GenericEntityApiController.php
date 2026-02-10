@@ -219,6 +219,11 @@ class GenericEntityApiController extends BaseApiController
 
 	public function GetObjects(Request $request, Response $response, array $args)
 	{
+    if ($args['entity'] == 'stock_log_count') {
+      $objects = $this->queryData($this->getDatabase()->stock_log(), $request->getQueryParams());
+      return $this->ApiResponse($response, ["count" => $objects->count()]);
+    }
+
 		if (!$this->IsValidExposedEntity($args['entity']) || $this->IsEntityWithNoListing($args['entity']))
 		{
 			return $this->GenericErrorResponse($response, 'Entity does not exist or is not exposed');
