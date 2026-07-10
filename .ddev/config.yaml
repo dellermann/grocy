@@ -1,0 +1,38 @@
+name: grocy
+type: php
+docroot: public
+php_version: "8.2"
+webserver_type: apache-fpm
+xdebug_enabled: false
+additional_hostnames: []
+additional_fqdns: []
+database:
+  type: mariadb
+  version: "11.8"
+use_dns_when_possible: true
+composer_version: "2"
+web_environment:
+  - GROCY_MODE=production
+  - GROCY_DATAPATH=/var/www/html/data
+nodejs_version: "18"
+
+# Upload settings - ensure data directory is writable
+upload_dirs:
+  - data
+
+# Hooks for post-start commands
+hooks:
+  post-start:
+    - exec: |
+        if [ ! -d "data" ]; then
+          mkdir -p data
+        fi
+        if [ ! -f "data/config.php" ]; then
+          cp config-dist.php data/config.php
+        fi
+        chmod -R 775 data
+        if [ ! -d "packages" ]; then
+          composer install
+        fi
+
+

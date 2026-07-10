@@ -3,3 +3,25 @@ embedded.txt
 /.release
 /packages
 /public/packages
+
+# DDEV-specific files
+/.ddev/.gitignore
+/.ddev/.homeadditions
+/.ddev/.ssh
+/.ddev/.global_commands
+/.ddev/commands/**/*.example
+/.ddev/commands/.DS_Store
+/.ddev/commands/**/.gitkeep
+/.ddev/db_snapshots
+/.ddev/import-db
+/.ddev/import.yaml
+/.ddev/config.local.yaml
+/.ddev/docker-compose.*.yaml
+/.ddev/.*downloads
+/.ddev/homeadditions
+/.ddev/mutagen
+/.ddev/.webimageBuild
+/.ddev/bin/*_downloaded
+/.ddev/config.*.y*ml
+/.ddev/.ddev-docker-*
+/.idea
