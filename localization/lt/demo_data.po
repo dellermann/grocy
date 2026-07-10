@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Bernd Bestel <bernd@berrnd.de>, 2022
 # Vytautas Barkauskas, 2025
@@ -32,23 +31,6 @@ msgstr "Saldainių spinta"
 
 msgid "Tinned food cupboard"
 msgstr "Konservuotų maisto produktų spinta"
-
-msgid "Fridge"
-msgstr "Šaldytuvas"
-
-msgid "Piece"
-msgid_plural "Pieces"
-msgstr[0] "Vienetas"
-msgstr[1] "Vienetai"
-msgstr[2] "Vienetų"
-msgstr[3] "Vienetų"
-
-msgid "Pack"
-msgid_plural "Packs"
-msgstr[0] "Pakuotė"
-msgstr[1] "Pakuotės"
-msgstr[2] "Pakuočių"
-msgstr[3] "Pakuočių"
 
 msgid "Glass"
 msgid_plural "Glasses"
